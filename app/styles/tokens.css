@@ -1,0 +1,45 @@
+:root {
+  /* JICHANGX X-FOLD Color System */
+  --c-deep-green: #103c37;
+  --c-high-orange: #ff6a26;
+  --c-mineral-white: #f3efe3;
+  --c-glacier-green: #a4c6b5;
+  --c-sandstone-gold: #e8d4a8;
+  --c-deep-graphite: #172321;
+  --c-pale-gray-green: #d7dfd5;
+
+  /* Semantic Aliases */
+  --bg-page: var(--c-mineral-white);
+  --bg-dark: var(--c-deep-green);
+  --bg-ink: var(--c-deep-graphite);
+  --text-primary: var(--c-deep-graphite);
+  --text-muted: #40524e;
+  --text-on-dark: var(--c-mineral-white);
+  --text-on-dark-muted: var(--c-glacier-green);
+  --accent: var(--c-high-orange);
+  --border-subtle: rgba(23, 35, 33, 0.16);
+  --border-dark: rgba(243, 239, 227, 0.2);
+
+  /* Typography */
+  --font-display: "Space Grotesk", "Bahnschrift", "DIN Alternate", "Arial Narrow", sans-serif;
+  --font-heading: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+
+  /* Spatial & Layout */
+  --container-max: 1380px;
+  --header-h: 72px;
+  --ease-fold: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sharp: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

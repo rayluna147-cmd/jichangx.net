@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <rect width="640" height="520" fill="#103C37"/>
+  <polygon points="0,0 440,0 260,520 0,520" fill="#172321" opacity="0.55"/>
+           <polygon points="120,0 210,0 520,520 430,520" fill="#FF6A26"/>
+           <polygon points="500,0 590,0 240,520 150,520" fill="#E8D4A8" opacity="0.88"/>
+           <circle cx="320" cy="260" r="140" fill="none" stroke="#A4C6B5" stroke-width="2" stroke-dasharray="8 6"/>
+  <g font-family="monospace" fill="#F3EFE3">
+    <text x="28" y="42" font-size="16" letter-spacing="3" opacity="0.85">GNT-01 // JICHANGX</text>
+    <text x="28" y="468" font-family="sans-serif" font-weight="800" font-size="42">光年梯</text>
+    <text x="28" y="498" font-size="16" letter-spacing="2" opacity="0.85">18 CNY / 120GB</text>
+  </g>
+</svg>

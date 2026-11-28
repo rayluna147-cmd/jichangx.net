@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <rect width="640" height="520" fill="#172321"/>
+  <polygon points="0,120 640,0 640,260 0,380" fill="#103C37"/>
+           <polygon points="80,0 160,0 480,520 400,520" fill="#A4C6B5" opacity="0.85"/>
+           <polygon points="460,0 520,0 220,520 160,520" fill="#FF6A26" opacity="0.9"/>
+           <rect x="200" y="140" width="240" height="240" fill="none" stroke="#E8D4A8" stroke-width="2" transform="rotate(15 320 260)"/>
+  <g font-family="monospace" fill="#F3EFE3">
+    <text x="28" y="42" font-size="16" letter-spacing="3" opacity="0.85">JLY-02 // JICHANGX</text>
+    <text x="28" y="468" font-family="sans-serif" font-weight="800" font-size="42">极连云</text>
+    <text x="28" y="498" font-size="16" letter-spacing="2" opacity="0.85">18 CNY / 100GB</text>
+  </g>
+</svg>

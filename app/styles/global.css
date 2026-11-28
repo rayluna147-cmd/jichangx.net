@@ -1,0 +1,307 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* Accessibility skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--c-high-orange);
+  color: var(--c-deep-graphite);
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  z-index: 9999;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 clamp(1.1rem, 3vw, 2.5rem);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.display-en {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+/* Architectural X-FOLD Section Dividers */
+.fold-band {
+  position: relative;
+  overflow: clip;
+}
+
+.fold-band--dark {
+  background: var(--c-deep-green);
+  color: var(--c-mineral-white);
+}
+
+.fold-band--ink {
+  background: var(--c-deep-graphite);
+  color: var(--c-mineral-white);
+}
+
+.fold-band--orange {
+  background: var(--c-high-orange);
+  color: var(--c-deep-graphite);
+}
+
+.fold-band--mineral {
+  background: var(--c-mineral-white);
+  color: var(--c-deep-graphite);
+}
+
+.fold-band--pale {
+  background: var(--c-pale-gray-green);
+  color: var(--c-deep-graphite);
+}
+
+.fold-cut-top {
+  clip-path: polygon(0 36px, 100% 0, 100% 100%, 0 100%);
+  margin-top: -36px;
+  padding-top: calc(36px + clamp(3rem, 6vw, 5.5rem));
+}
+
+.fold-cut-diag {
+  clip-path: polygon(0 0, 100% 36px, 100% 100%, 0 calc(100% - 36px));
+}
+
+/* Section Eyebrow */
+.xf-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.xf-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: var(--c-high-orange);
+  display: inline-block;
+}
+
+/* Buttons */
+.xf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.82rem 1.45rem;
+  border: 1.5px solid currentColor;
+  background: transparent;
+  font-weight: 700;
+  font-size: 0.94rem;
+  cursor: pointer;
+  transition: transform 0.25s var(--ease-fold), background 0.25s var(--ease-fold), color 0.25s var(--ease-fold);
+}
+.xf-btn:hover {
+  transform: translate(-2px, -2px);
+}
+.xf-btn--primary {
+  background: var(--c-high-orange);
+  border-color: var(--c-high-orange);
+  color: var(--c-deep-graphite);
+}
+.xf-btn--primary:hover {
+  background: var(--c-sandstone-gold);
+  border-color: var(--c-sandstone-gold);
+}
+.xf-btn--dark {
+  background: var(--c-deep-green);
+  border-color: var(--c-deep-green);
+  color: var(--c-mineral-white);
+}
+.xf-btn--dark:hover {
+  background: var(--c-high-orange);
+  border-color: var(--c-high-orange);
+  color: var(--c-deep-graphite);
+}
+.xf-btn--ghost-light {
+  border-color: rgba(243, 239, 227, 0.45);
+  color: var(--c-mineral-white);
+}
+.xf-btn--ghost-light:hover {
+  background: var(--c-mineral-white);
+  color: var(--c-deep-graphite);
+}
+
+/* Editorial Prose Styling */
+.xf-prose {
+  font-size: 1.04rem;
+  line-height: 1.88;
+  color: var(--c-deep-graphite);
+  max-width: 78ch;
+}
+.xf-prose h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  font-weight: 700;
+  margin: 2.8rem 0 1.1rem;
+  padding-left: 1rem;
+  border-left: 4px solid var(--c-high-orange);
+  line-height: 1.32;
+}
+.xf-prose h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.18rem, 2vw, 1.42rem);
+  font-weight: 700;
+  margin: 2rem 0 0.75rem;
+  color: var(--c-deep-green);
+}
+.xf-prose p {
+  margin: 0 0 1.25rem;
+}
+.xf-prose ul,
+.xf-prose ol {
+  margin: 0 0 1.35rem;
+  padding-left: 1.4rem;
+}
+.xf-prose li {
+  margin-bottom: 0.5rem;
+}
+.xf-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8rem 0;
+  font-size: 0.94rem;
+}
+.xf-prose th,
+.xf-prose td {
+  border: 1px solid var(--border-subtle);
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+}
+.xf-prose th {
+  background: var(--c-deep-green);
+  color: var(--c-mineral-white);
+  font-weight: 600;
+}
+.xf-prose tr:nth-child(even) td {
+  background: rgba(16, 60, 55, 0.04);
+}
+.xf-prose blockquote {
+  margin: 1.8rem 0;
+  padding: 1.1rem 1.4rem;
+  background: var(--c-pale-gray-green);
+  border-left: 4px solid var(--c-deep-green);
+  font-size: 0.98rem;
+}
+.xf-prose code {
+  font-family: var(--font-mono);
+  background: rgba(16, 60, 55, 0.1);
+  padding: 0.12rem 0.38rem;
+  font-size: 0.9em;
+}
+.xf-prose a {
+  color: var(--c-deep-green);
+  text-decoration: underline;
+  text-decoration-color: var(--c-high-orange);
+  text-underline-offset: 3px;
+}
+
+/* Breadcrumbs */
+.xf-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-bottom: 1.4rem;
+}
+.xf-breadcrumb a:hover {
+  color: var(--c-high-orange);
+}
+
+/* Data Tables (Accessible & Responsive) */
+.xf-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+}
+.xf-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+.xf-data-table th,
+.xf-data-table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  white-space: nowrap;
+}
+.xf-data-table th {
+  background: var(--c-deep-graphite);
+  color: var(--c-mineral-white);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .fold-cut-top {
+    clip-path: polygon(0 18px, 100% 0, 100% 100%, 0 100%);
+    margin-top: -18px;
+    padding-top: calc(18px + 2.5rem);
+  }
+  .xf-prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}

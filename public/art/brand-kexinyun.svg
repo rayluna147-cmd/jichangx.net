@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <rect width="640" height="520" fill="#D7DFD5"/>
+  <polygon points="0,0 260,0 560,520 300,520" fill="#103C37"/>
+           <polygon points="380,0 640,0 340,520 80,520" fill="#A4C6B5" opacity="0.88"/>
+           <polygon points="240,180 400,180 320,360" fill="#FF6A26"/>
+  <g font-family="monospace" fill="#172321">
+    <text x="28" y="42" font-size="16" letter-spacing="3" opacity="0.85">KXY-06 // JICHANGX</text>
+    <text x="28" y="468" font-family="sans-serif" font-weight="800" font-size="42">可信云</text>
+    <text x="28" y="498" font-size="16" letter-spacing="2" opacity="0.85">15 CNY / 60GB</text>
+  </g>
+</svg>

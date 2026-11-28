@@ -1,0 +1,1283 @@
+{
+  "site": "https://jichangx.net",
+  "updatedAt": "2026-11-28",
+  "count": 86,
+  "keywords": [
+    {
+      "keyword": "机场推荐",
+      "group": "核心转化词",
+      "intent": "商业决策",
+      "primaryUrl": "/choose/",
+      "parentCluster": "/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kuaili",
+        "sujie",
+        "edgenova",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "新手机场",
+      "group": "choose",
+      "intent": "商业对比",
+      "primaryUrl": "/choose/beginner/",
+      "parentCluster": "/choose/",
+      "relatedBrands": [
+        "guangnianti",
+        "kuaili",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "便宜机场",
+      "group": "choose",
+      "intent": "商业对比",
+      "primaryUrl": "/choose/budget/",
+      "parentCluster": "/choose/",
+      "relatedBrands": [
+        "kexinyun",
+        "kuaili",
+        "sujie",
+        "guangnianti"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "长期使用机场",
+      "group": "choose",
+      "intent": "商业对比",
+      "primaryUrl": "/choose/long-term/",
+      "parentCluster": "/choose/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "稳定机场",
+      "group": "choose",
+      "intent": "商业对比",
+      "primaryUrl": "/choose/stable/",
+      "parentCluster": "/choose/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "edgenova"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "性价比机场",
+      "group": "choose",
+      "intent": "商业对比",
+      "primaryUrl": "/choose/value/",
+      "parentCluster": "/choose/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "边缘节点评测",
+      "group": "reports",
+      "intent": "商业对比",
+      "primaryUrl": "/reports/edgenova/",
+      "parentCluster": "/reports/",
+      "relatedBrands": [
+        "edgenova",
+        "jilianyun",
+        "guangnianti"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "光年梯评测",
+      "group": "reports",
+      "intent": "商业对比",
+      "primaryUrl": "/reports/guangnianti/",
+      "parentCluster": "/reports/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "极连云评测",
+      "group": "reports",
+      "intent": "商业对比",
+      "primaryUrl": "/reports/jilianyun/",
+      "parentCluster": "/reports/",
+      "relatedBrands": [
+        "jilianyun",
+        "guangnianti",
+        "edgenova"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "可信云评测",
+      "group": "reports",
+      "intent": "商业对比",
+      "primaryUrl": "/reports/kexinyun/",
+      "parentCluster": "/reports/",
+      "relatedBrands": [
+        "kexinyun",
+        "kuaili",
+        "guangnianti"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "快狸评测",
+      "group": "reports",
+      "intent": "商业对比",
+      "primaryUrl": "/reports/kuaili/",
+      "parentCluster": "/reports/",
+      "relatedBrands": [
+        "kuaili",
+        "sujie",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "速界评测",
+      "group": "reports",
+      "intent": "商业对比",
+      "primaryUrl": "/reports/sujie/",
+      "parentCluster": "/reports/",
+      "relatedBrands": [
+        "sujie",
+        "kuaili",
+        "kexinyun"
+      ],
+      "commercialValue": "high",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "机场流量成本",
+      "group": "research",
+      "intent": "知识教程",
+      "primaryUrl": "/research/data-cost/",
+      "parentCluster": "/research/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "月付机场套餐",
+      "group": "research",
+      "intent": "知识教程",
+      "primaryUrl": "/research/monthly/",
+      "parentCluster": "/research/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "不限时机场",
+      "group": "research",
+      "intent": "知识教程",
+      "primaryUrl": "/research/no-expiry/",
+      "parentCluster": "/research/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "年付机场套餐",
+      "group": "research",
+      "intent": "知识教程",
+      "primaryUrl": "/research/yearly/",
+      "parentCluster": "/research/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "光年梯对比边缘节点",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/guangnianti-vs-edgenova/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "guangnianti",
+        "edgenova"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "光年梯对比极连云",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/guangnianti-vs-jilianyun/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "光年梯对比可信云",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/guangnianti-vs-kexinyun/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "guangnianti",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "光年梯对比快狸",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/guangnianti-vs-kuaili/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "guangnianti",
+        "kuaili"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "光年梯对比速界",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/guangnianti-vs-sujie/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "guangnianti",
+        "sujie"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "极连云对比边缘节点",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/jilianyun-vs-edgenova/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "jilianyun",
+        "edgenova"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "快狸对比可信云",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/kuaili-vs-kexinyun/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "kuaili",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "快狸对比速界",
+      "group": "versus",
+      "intent": "商业对比",
+      "primaryUrl": "/versus/kuaili-vs-sujie/",
+      "parentCluster": "/versus/",
+      "relatedBrands": [
+        "kuaili",
+        "sujie"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Android机场教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/android/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Clash Meta内核",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/clash-meta/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Clash Verge教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/clash-verge/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "iOS机场教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/ios/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "macOS机场教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/macos/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Shadowrocket教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/shadowrocket/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "sing-box教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/sing-box/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "订阅故障排查",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/subscription-fix/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "TUN模式教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/tun-mode/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Windows机场教程",
+      "group": "manual",
+      "intent": "知识教程",
+      "primaryUrl": "/manual/windows/",
+      "parentCluster": "/manual/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "AI服务网络需求",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/ai-network-guide/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "品牌真实性识别",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/brand-authenticity/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "机场优惠码指南",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/coupon-guide/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "DNS解析优化",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/dns-leak/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "免费梯子风险",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/free-proxy-risk/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "IPLC和IEPL区别",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/iplc-iepl/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "网络延迟与带宽",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/latency-bandwidth/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "长期套餐风险",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/long-term-plan-risk/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "节点超时排查",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/node-timeout/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "流媒体网络需求",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/streaming-network-guide/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "流量倍率解释",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/traffic-multiplier/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "VPN和机场区别",
+      "group": "knowledge",
+      "intent": "知识教程",
+      "primaryUrl": "/knowledge/vpn-vs-proxy/",
+      "parentCluster": "/knowledge/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "100GB和120GB怎么选",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/100gb-vs-120gb/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "15元与18元套餐差异",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/15-vs-18-yuan/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "安卓代理保活",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/android-battery-optimization/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "备用机场推荐",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/backup-airport-strategy/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "浏览器代理冲突",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/browser-proxy-conflict/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "15元左右机场",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/budget-15-yuan-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "18元左右机场",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/budget-18-yuan-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "25元以内机场",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/budget-under-25-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "三网宽带选机场",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/china-telecom-unicom-mobile/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Clash自动测速",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/clash-url-test-explained/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "机场优惠码汇总",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/coupon-code-all-six/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "100GB流量需求",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/data-100gb-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "120GB流量需求",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/data-120gb-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "50GB流量够不够",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/data-50gb-enough/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "60GB适合什么需求",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/data-60gb-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "设备数限制解释",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/device-limit-and-ip-limit/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "晚高峰自测方法",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/evening-peak-self-test/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "开发者终端代理",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/github-npm-proxy-tips/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "套餐价格计算",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/how-to-calculate-plan-cost/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "如何判断评测证据",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/how-to-judge-review-evidence/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "小火箭按需连接",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/ios-on-demand-rules/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "IPv6代理冲突",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/ipv6-proxy-conflicts/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "机场X编辑标准",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/jichangx-editorial-standards/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "macOS TUN权限",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/macos-tun-permission/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "手机代理体验排查",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/mobile-5g-vs-wifi-proxy/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "机场续费评估",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/monthly-budget-audit/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "多设备流量估算",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/multi-device-traffic-plan/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "品牌购买前检查",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/pre-purchase-checklist/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "节点名称解读",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/reading-node-names/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "远程办公机场选择",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/remote-work-proxy-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "流量重置日说明",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/reset-day-billing-explained/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "规则模式与全局模式",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/rule-vs-global-mode/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "学生党机场推荐",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/student-budget-proxy-guide/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "账号与订阅安全",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/subscription-security-basics/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "更换机场迁移教程",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/switching-airport-smoothly/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "系统时间导致断连",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/system-time-tls-error/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "WebRTC防泄漏",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/webrtc-ip-leak-basics/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "机场基础知识",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/what-is-airport-subscription/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "无限流量真相",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/why-not-unlimited-data/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "keyword": "Windows应用不走代理",
+      "group": "journal",
+      "intent": "知识教程",
+      "primaryUrl": "/journal/windows-uwp-loopback/",
+      "parentCluster": "/journal/",
+      "relatedBrands": [
+        "guangnianti",
+        "jilianyun",
+        "kexinyun"
+      ],
+      "commercialValue": "medium",
+      "status": "published",
+      "updatedAt": "2026-11-28"
+    }
+  ]
+}

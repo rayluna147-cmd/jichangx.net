@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <rect width="640" height="520" fill="#F3EFE3"/>
+  <g fill="none" stroke="#103C37" stroke-width="2" opacity="0.55">
+             <path d="M0,100 Q160,20 320,120 T640,90"/>
+             <path d="M0,180 Q180,100 360,200 T640,170"/>
+             <path d="M0,260 Q200,180 400,280 T640,250"/>
+             <path d="M0,340 Q220,260 440,360 T640,330"/>
+           </g>
+           <polygon points="320,80 420,260 320,440 220,260" fill="#FF6A26" opacity="0.88"/>
+  <g font-family="monospace" fill="#172321">
+    <text x="28" y="42" font-size="16" letter-spacing="3" opacity="0.85">XF-GEO // JICHANGX</text>
+    <text x="28" y="468" font-family="sans-serif" font-weight="800" font-size="42">TERRAIN</text>
+    <text x="28" y="498" font-size="16" letter-spacing="2" opacity="0.85">KNOWLEDGE MATRIX</text>
+  </g>
+</svg>
