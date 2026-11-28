@@ -7,8 +7,8 @@ import { AffiliateButton, CouponCopy, RankingDisclosure } from "~/components/Aff
 
 export function meta() {
   return buildMeta({
-    title: "品牌探索中心 — 六大收录机场档案与参数核验",
-    description: "探索机场X收录的六个真实推广品牌：光年梯、极连云、快狸、速界、边缘节点与可信云的独立档案、折前价格、月流量与优惠码。",
+    title: "品牌探索中心 — 收录机场独立档案与参数核验",
+    description: "探索机场X持续收录并核验的机场品牌独立档案、折前价格、月流量、优惠码与待核实清单。",
     path: "/explore/",
     updatedAt: SITE.lastUpdated,
   });
@@ -21,7 +21,7 @@ export default function ExploreIndex() {
       <section className="fold-band fold-band--dark" style={{ padding: "3.5rem 0" }}>
         <div className="container">
           <nav className="xf-breadcrumb"><Link to="/">首页</Link> / <span>品牌探索</span></nav>
-          <div className="xf-eyebrow" style={{ color: "#E8D4A8" }}>BRAND DIRECTORY // 6 VERIFIED PROVIDERS</div>
+          <div className="xf-eyebrow" style={{ color: "#E8D4A8" }}>BRAND DIRECTORY // {BRANDS.length} VERIFIED PROVIDERS</div>
           <h1 style={{ fontSize: "clamp(2rem, 4vw, 3.2rem)", margin: "0 0 1rem" }}>品牌探索中心</h1>
           <p style={{ maxWidth: "60ch", color: "#D7DFD5", margin: "0 0 1.5rem" }}>
             每个品牌拥有独立的 X-FOLD 档案页，完整列出已核验的折前月付价格、标称月流量、优惠码、推荐顺位说明与购买前待核实项。

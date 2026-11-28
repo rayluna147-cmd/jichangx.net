@@ -74,7 +74,7 @@ export function SiteFooter() {
 
           <div>
             <h3 className="mono" style={{ fontSize: "0.78rem", color: "#E8D4A8", margin: "0 0 0.85rem" }}>
-              六大收录品牌（固定顺位）
+              收录品牌档案（持续更新）
             </h3>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "0.45rem", fontSize: "0.9rem" }}>
               {BRANDS.map((b) => (

@@ -20,9 +20,9 @@ export function loader() {
 
 export function meta() {
   return buildMeta({
-    title: "2026 机场推荐：六大月付品牌排行、折前价格与单位流量成本对比",
+    title: "2026 机场推荐：收录月付品牌排行、折前价格与单位流量成本对比",
     description:
-      "机场X核心机场推荐专题：按固定编辑顺位与真实折前月付价格、月流量、优惠码全面对比光年梯、极连云、快狸、速界、边缘节点与可信云，附交互式预算决策地图。",
+      "机场X核心机场推荐专题：持续更新并按透明编辑顺位与真实折前月付价格、月流量、优惠码全面对比收录机场品牌，附交互式预算决策地图。",
     path: "/choose/",
     updatedAt: SITE.lastUpdated,
   });
@@ -85,10 +85,10 @@ export default function ChoosePage() {
             CORE PILLAR // 机场推荐 · 2026 核验更新：{SITE.lastUpdated}
           </div>
           <h1 style={{ fontSize: "clamp(2rem, 4.2vw, 3.4rem)", margin: "0 0 1rem", lineHeight: 1.18 }}>
-            机场推荐（2026）：六大真实月付品牌参数对比与预算选购指南
+            机场推荐（2026）：收录月付品牌参数对比与预算选购指南
           </h1>
           <p style={{ maxWidth: "66ch", color: "#D7DFD5", margin: "0 0 1.5rem", fontSize: "1.02rem" }}>
-            本页是机场X（JICHANGX）围绕「机场推荐」建设的核心决策中心。我们不堆砌无法验证的宣传口号，而是把六个指定推广品牌的折前月付价格、标称月流量、单位流量成本、优惠码与已知局限完整摊开，帮助你按真实预算直接完成筛选。
+            本页是机场X（JICHANGX）围绕「机场推荐」建设的核心决策中心。我们持续收录并核验各大品牌的折前月付价格、标称月流量、单位流量成本、优惠码与已知局限，帮助你按真实预算直接完成筛选。
           </p>
           <RankingDisclosure dark />
         </div>
@@ -132,7 +132,7 @@ export default function ChoosePage() {
             </div>
           </div>
 
-          <h2 style={{ fontSize: "1.75rem", margin: "0 0 1.25rem" }}>二、六大品牌固定综合推荐顺位总表</h2>
+          <h2 style={{ fontSize: "1.75rem", margin: "0 0 1.25rem" }}>二、收录品牌综合推荐顺位总表（当前共 {BRANDS.length} 家）</h2>
           <div style={{ display: "grid", gap: "1.25rem", marginBottom: "3rem" }}>
             {BRANDS.map((brand) => (
               <article

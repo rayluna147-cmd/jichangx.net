@@ -10,9 +10,9 @@ const CATEGORY_META: Record<
   { title: string; en: string; desc: string }
 > = {
   reports: {
-    title: "六大品牌深度评测",
+    title: "品牌独立深度评测",
     en: "DEEP REPORTS",
-    desc: "六篇独立长文深度评测，围绕真实折前月付价格、标称月流量、单位流量成本与购买前核验清单展开。",
+    desc: "持续更新的品牌长文深度评测，围绕真实折前月付价格、标称月流量、单位流量成本与购买前核验清单展开。",
   },
   research: {
     title: "套餐价格与流量研究",

@@ -13,7 +13,7 @@ import { DecisionMap } from "~/components/DecisionMap";
 
 export function meta() {
   return buildMeta({
-    title: "机场X (JICHANGX) — 机场推荐、预算决策地图与六大品牌独立评测",
+    title: "机场X (JICHANGX) — 机场推荐、预算决策地图与收录品牌独立评测",
     description: SITE.description,
     path: "/",
     updatedAt: SITE.lastUpdated,
@@ -80,7 +80,7 @@ export default function Home() {
                 color: "#F3EFE3",
               }}
             >
-              打破选择的惯性：中文机场推荐、六大品牌独立评测与预算决策地图
+              打破选择的惯性：中文机场推荐、品牌独立评测与预算决策地图
             </h1>
             <p
               style={{
@@ -90,7 +90,7 @@ export default function Home() {
                 maxWidth: "54ch",
               }}
             >
-              机场X（JICHANGX）拒绝复读机式推荐榜单。我们公开核验六大品牌折前月付价格、标称月流量与优惠码，用二维坐标与透明编辑顺位，帮你在 15–25 元月付区间做出理性决策。
+              机场X（JICHANGX）拒绝复读机式推荐榜单。我们持续核验各收录品牌的折前月付价格、标称月流量与优惠码，用二维坐标与透明编辑顺位，帮你在不同预算区间做出理性决策。
             </p>
 
             {/* Live Active Brand Bar linked with OrbitImages */}
@@ -156,7 +156,7 @@ export default function Home() {
         <div className="container">
           <div className="xf-eyebrow">SCENE 02 // OPEN THE FOLD</div>
           <SplitText
-            text="六个真实品牌，一条透明的坐标折线"
+            text="真实核验品牌，一条透明的坐标折线"
             as="h2"
             className="xf-scene-h2"
           />
@@ -171,10 +171,10 @@ export default function Home() {
       <section className="fold-band fold-band--ink fold-cut-top" style={{ paddingBottom: "clamp(3.5rem, 6vw, 5.5rem)" }}>
         <div className="container">
           <div className="xf-eyebrow" style={{ color: "#E8D4A8" }}>
-            SCENE 03 // SIX PERSPECTIVES · 六品牌互动探索
+            SCENE 03 // BRAND PERSPECTIVES · 品牌互动探索
           </div>
           <h2 style={{ fontSize: "clamp(1.7rem, 3vw, 2.5rem)", margin: "0 0 1.75rem" }}>
-            切换六个品牌视角：参数、优惠码与推荐理由联动
+            切换不同品牌视角：参数、优惠码与推荐理由联动
           </h2>
 
           {/* Brand Selector Strip */}
@@ -297,7 +297,7 @@ export default function Home() {
       <section className="fold-band fold-band--orange fold-cut-top" style={{ paddingBottom: "clamp(3.5rem, 6vw, 5.5rem)" }}>
         <div className="container">
           <div className="xf-eyebrow" style={{ color: "#172321" }}>
-            SCENE 05 // THE REVIEW FOLD · 六篇独立深度评测
+            SCENE 05 // THE REVIEW FOLD · 品牌独立深度评测
           </div>
           <h2 style={{ fontSize: "clamp(1.7rem, 3vw, 2.5rem)", margin: "0 0 1.75rem", color: "#172321" }}>
             每一篇评测都从不同预算与使用角度切入

@@ -9,7 +9,7 @@ export const SITE = {
   language: "zh-Hans",
   tagline: "打破选择的惯性 — 中文机场推荐、套餐坐标研究与独立评测平台",
   description:
-    "机场X（JICHANGX）是面向中文用户的独立机场推荐与套餐价格研究平台，提供交互式预算决策地图、六大品牌深度评测、月付流量成本对比、客户端教程与网络百科。",
+    "机场X（JICHANGX）是面向中文用户的独立机场推荐与套餐价格研究平台，提供交互式预算决策地图、收录品牌深度评测、月付流量成本对比、客户端教程与网络百科。",
   publisher: "机场X编辑部",
   email: "editorial@jichangx.net",
   established: "2026-11-28",
@@ -56,7 +56,7 @@ export const NAV_ITEMS: NavItem[] = [
     label: "品牌探索",
     enLabel: "EXPLORE",
     to: "/explore/",
-    description: "六个指定推广品牌的独立档案与参数核验",
+    description: "收录品牌的独立档案与参数核验",
     image: "/art/brand-jilianyun.svg",
   },
   {
@@ -64,7 +64,7 @@ export const NAV_ITEMS: NavItem[] = [
     label: "深度评测",
     enLabel: "REPORTS",
     to: "/reports/",
-    description: "六篇2500字级独立深度分析与购买前清单",
+    description: "收录品牌长文深度分析与购买前核验清单",
     image: "/art/brand-kuaili.svg",
   },
   {
