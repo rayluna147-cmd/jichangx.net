@@ -4,4 +4,4 @@
 2. **固定综合推荐顺位**：`1. 光年梯 -> 2. 极连云 -> 3. 快狸 -> 4. 速界 -> 5. 边缘节点 -> 6. 可信云`。商业顺位必须与独立性能测试区分，绝不编造测速数据。
 3. **可信云双斜杠保留**：`https://everett7623.kosingaff.com//#/?code=4PQnpXx6` 中的双斜杠必须原样保留。
 4. **静态预渲染要求**：`react-router.config.ts` 保持 `ssr: false` 并在 `prerender()` 中枚举全部正式公开路由，确保核心正文、价格、优惠码与 JSON-LD 直接存在于初始 HTML 中。
-5. **发布前校验**：任何修改后必须依次通过 `npm run check`、`npm run build`、`npm run validate` 与 `npm run seo:audit`。
+5. **发布前校验与自动推送**：任何修改后必须依次通过 `npm run check`、`npm run build`、`npm run validate` 与 `npm run seo:audit`，然后自动提交并推送到 `origin main`（`https://github.com/rayluna147-cmd/jichangx.net.git`），无需等待用户手动推送。本仓库已配置 `.git/hooks/post-commit` 自动推送钩子。

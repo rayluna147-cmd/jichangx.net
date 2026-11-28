@@ -10,7 +10,8 @@
     "check": "react-router typegen && tsc --noEmit",
     "validate": "node scripts/validate-site.mjs",
     "seo:audit": "node scripts/seo-audit.mjs",
-    "indexnow": "node scripts/indexnow-submit.mjs"
+    "indexnow": "node scripts/indexnow-submit.mjs",
+    "publish": "npm run check && npm run build && npm run validate && npm run seo:audit && git push origin main"
   },
   "dependencies": {
     "@react-router/node": "^7.6.1",
